@@ -3,11 +3,10 @@
 ### 👨‍💻 About Me
 
 - 💻 Full Stack & GenAI Developer from **India**
-- 🚀 Currently building **SmartEdu**
+- 🚀 Currently building **JobFlow**
 - 🧠 Interested in **AI-powered Web Applications**
 - 💬 Ask me about **React, JavaScript, Tailwind, Node.js**
 - 📫 Reach me: **singhaditya.cs@gmail.com**
-- 🌐 Portfolio: **www.singhaditya.dev**
 
 ---
 
@@ -29,10 +28,6 @@
 
 <a href="https://instagram.com/singhaditya_adi">
 <img src="https://skillicons.dev/icons?i=instagram"/>
-</a>
-
-<a href="https://singhaditya.dev">
-<img src="https://skillicons.dev/icons?i=rocket"/>
 </a>
 
 </p>
