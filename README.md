@@ -2,7 +2,7 @@
 
 ### 👨‍💻 About Me
 
-- 💻 Full Stack & GenAI Developer from **India**
+- 💻 Full Stack & GenAI Developer
 - 🚀 Currently building **JobFlow**
 - 🧠 Interested in **AI-powered Web Applications**
 - 💬 Ask me about **React, JavaScript, Tailwind, Node.js**
