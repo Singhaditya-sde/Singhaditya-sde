@@ -3,7 +3,7 @@
 ### 👨‍💻 About Me
 
 - 💻 Full Stack & GenAI Developer
-- 🚀 Currently building **JobFlow**
+- 🚀 Currently building **Internlogy**
 - 🧠 Interested in **AI-powered Web Applications**
 - 💬 Ask me about **React, JavaScript, Tailwind, Node.js**
 - 📫 Reach me: **singhaditya.cs@gmail.com**
